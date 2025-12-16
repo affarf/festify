@@ -1,2 +1,1 @@
-# festify
-a mobile app that simplifies event creation, management, and participation
+Festify is a scalable Android application designed to centralize campus event discovery and management. Architected with modern Android standards (MVVM, Coroutines, Hilt), it leverages Firebase for real-time data synchronization and implements optimistic UI patterns to ensure a seamless, lag-free user experience. Includes a custom "Vouch" verification system to build community trust.
